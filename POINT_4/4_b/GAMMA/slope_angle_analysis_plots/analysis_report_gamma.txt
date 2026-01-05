@@ -1,0 +1,23 @@
+===============================================
+RIMLESS WHEEL - SLOPE ANGLE PARAMETER ANALYSIS REPORT
+===============================================
+Analysis Date: 15-Jun-2025 14:16:11
+Parameter range: -0.200 to 0.300 rad (-11.5° to 17.2°)
+Step size: 0.020 rad (1.15°)
+Number of simulations: 26
+Fixed parameters:
+  - Initial angular velocity: 0.95 rad/s
+  - Leg length: 1.0 m
+  - Half inter-leg angle (alpha): 0.3927 rad (22.5°)
+
+PHYSICAL SIGNIFICANCE OF SLOPE ANGLE:
+  - Positive gamma: downward slope (gravity assists motion)
+  - Negative gamma: upward slope (gravity opposes motion)
+  - Zero gamma: horizontal surface (original pendulum dynamics)
+  - Critical angles may exist where behavior transitions occur
+
+BEHAVIOR DISTRIBUTION:
+  - Stop behaviors: 26 (100.0%)
+  - Limit cycle behaviors: 0 (0.0%)
+  - Unknown behaviors: 0 (0.0%)
+

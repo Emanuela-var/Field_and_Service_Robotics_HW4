@@ -1,0 +1,67 @@
+===============================================
+RIMLESS WHEEL - LEG LENGTH PARAMETER ANALYSIS REPORT
+===============================================
+Analysis Date: 15-Jun-2025 13:22:08
+Parameter range: 0.50 to 2.00 (step: 0.10)
+Number of simulations: 16
+Fixed parameters:
+  - Initial angular velocity: 0.95 rad/s
+  - Half inter-leg angle (alpha): 0.3927 rad (22.5°)
+  - Slope angle (gamma): 0.0800 rad (4.6°)
+
+DETAILED SIMULATION RESULTS:
+Index      leg length      Attractor    Amplitude    Period         
+-----      --------        ---------    ---------    ------         
+1          0.50            Stop         N/A          N/A            
+2          0.60            Stop         N/A          N/A            
+3          0.70            Stop         N/A          N/A            
+4          0.80            Stop         N/A          N/A            
+5          0.90            Stop         N/A          N/A            
+6          1.00            Stop         N/A          N/A            
+7          1.10            Limit_Cycle  0.2057       1.0850         
+8          1.20            Limit_Cycle  0.1910       1.1333         
+9          1.30            Limit_Cycle  0.2067       1.1796         
+10         1.40            Limit_Cycle  0.1968       1.2241         
+11         1.50            Limit_Cycle  0.1962       1.2671         
+12         1.60            Limit_Cycle  0.2017       1.3086         
+13         1.70            Limit_Cycle  0.1986       1.3489         
+14         1.80            Limit_Cycle  0.1884       1.3880         
+15         1.90            Limit_Cycle  0.2094       1.4260         
+16         2.00            Limit_Cycle  0.1936       1.4631         
+
+TRANSITION ANALYSIS:
+  Transition 1: At leg length = 1.10, Stop -> Limit_Cycle
+  Total transitions: 1
+
+STATISTICAL SUMMARY:
+  Stopping cases: 6 (37.5% of total)
+  Limit cycle cases: 10 (62.5% of total)
+  Unknown cases: 0 (0.0% of total)
+
+LIMIT CYCLE CHARACTERISTICS:
+  Parameter range for cycles: 1.10 to 2.00
+  Amplitude statistics:
+    Mean: 0.1988 ± 0.0070 rad
+    Range: 0.1884 to 0.2094 rad
+  Period statistics:
+    Mean: 1.2824 ± 0.1269 s
+    Range: 1.0850 to 1.4631 s
+  Energy statistics:
+    Mean final energy: -14.3801 ± 2.8121 J
+    Energy range: -18.5650 to -10.1724 J
+
+PHYSICAL INSIGHTS AND THEORETICAL ANALYSIS:
+  Theoretical expectations for leg length variation:
+    - Natural frequency scaling: ω₀ ∝ √(g/l)
+    - Inertia scaling: I ∝ ml²
+    - Energy scaling affects stability boundaries
+    - Longer legs should produce slower oscillations
+    - Impact velocity threshold scales as √(g/l)
+
+  Theoretical validation:
+    Period-length correlation coefficient: 1.000
+    Strong correlation confirms √(l) scaling prediction
+
+===============================================
+END OF ANALYSIS REPORT
+===============================================

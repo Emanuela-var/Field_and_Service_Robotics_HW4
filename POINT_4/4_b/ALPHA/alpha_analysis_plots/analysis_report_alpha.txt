@@ -1,0 +1,54 @@
+===============================================
+RIMLESS WHEEL - ALPHA (HALF INTER-LEG ANGLE) PARAMETER ANALYSIS REPORT
+===============================================
+Analysis Date: 15-Jun-2025 14:32:13
+Parameter range: 0.1963 to 0.7854 rad (11.2° to 45.0°)
+Number of simulations: 7
+Fixed parameters:
+  - Leg length: 1.0 m
+  - Initial angular velocity: 0.95 rad/s
+  - Slope angle (gamma): 0.0800 rad (4.6°)
+
+PHYSICAL SIGNIFICANCE OF ALPHA:
+  Alpha represents half the angle between adjacent legs of the rimless wheel.
+  Key effects:
+    - Controls step length: step = 2*l*sin(alpha)
+    - Affects impact conditions through theta jumps of 2*alpha
+    - Influences velocity reduction factor: cos(2*alpha)
+    - Determines impact frequency and energy dissipation
+
+DETAILED SIMULATION RESULTS:
+Index  Alpha(rad)   Alpha(°)   Attractor    Amplitude    Period       Step Length    
+-----  --------     -------    ---------    ---------    ------       -----------    
+1      0.1963       11.2       Limit_Cycle  0.1157       0.2066       0.3902         
+2      0.2945       16.9       Limit_Cycle  0.1642       0.4286       0.5806         
+3      0.3927       22.5       Stop         N/A          N/A          0.7654         
+4      0.4909       28.1       Stop         N/A          N/A          0.9428         
+5      0.5890       33.8       Stop         N/A          N/A          1.1111         
+6      0.6872       39.4       Stop         N/A          N/A          1.2688         
+7      0.7854       45.0       Stop         N/A          N/A          1.4142         
+
+THEORETICAL PREDICTIONS FOR ALPHA VARIATION:
+  Expected behaviors:
+    - Small alpha: Frequent impacts, high energy dissipation
+    - Large alpha: Less frequent impacts, lower energy dissipation
+    - Impact velocity scaling: v_after = cos(2*alpha) * v_before
+    - Critical alpha values may exist where behavior transitions occur
+
+IMPACT CHARACTERISTICS ANALYSIS:
+  Alpha = 0.196 rad (11.2°): Velocity reduction factor = 0.924
+  Alpha = 0.295 rad (16.9°): Velocity reduction factor = 0.831
+  Alpha = 0.393 rad (22.5°): Velocity reduction factor = 0.707
+  Alpha = 0.491 rad (28.1°): Velocity reduction factor = 0.556
+  Alpha = 0.589 rad (33.8°): Velocity reduction factor = 0.383
+  Alpha = 0.687 rad (39.4°): Velocity reduction factor = 0.195
+  Alpha = 0.785 rad (45.0°): Velocity reduction factor = 0.000
+
+STATISTICAL SUMMARY:
+  Stopping cases: 5 (71.4% of total)
+  Limit cycle cases: 2 (28.6% of total)
+  Unknown cases: 0 (0.0% of total)
+
+===============================================
+END OF ALPHA ANALYSIS REPORT
+===============================================
