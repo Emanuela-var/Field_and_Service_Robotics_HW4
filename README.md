@@ -11,7 +11,7 @@ Master's Degree in Automation and Robotics Engineering
 
 This repository contains the solutions for Homework 4 of the Field and Service Robotics course. The homework covers underwater robotics dynamics, quadruped locomotion control using Model Predictive Control (MPC), and passive dynamic walking analysis with the rimless wheel model.
 
-📁 **Full files available on [Google Drive](link-to-google-drive)** (due to large video files)
+📁 **Full files also available on [Google Drive](link-to-google-drive)** 
 
 ## Repository Structure
 
